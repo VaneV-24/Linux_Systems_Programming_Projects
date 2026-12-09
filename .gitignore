@@ -54,13 +54,11 @@ dkms.conf
 # debug information files
 *.dwo
 
-/.gitignore
-/.DS_Store
-/.gitattributes
-/project2/proj2
-/project2/proj2TestCases.txt
-/project2/Operating Systems - Project 2.pdf
-/project3/mailbox
-/project3/typescript
-/project4/server
-/project4/typescript
+.DS_Store
+project2/proj2
+project2/proj2TestCases.txt
+project2/Operating Systems - Project 2.pdf
+project3/mailbox
+project3/typescript
+project4/server
+project4/typescript
